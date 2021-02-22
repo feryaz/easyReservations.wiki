@@ -14,5 +14,5 @@ To work out how much tax is applicable to a given price there is a calculation l
 Tax calculations are performed **per line**, not per item. For a tax rate of 20%, the following would be used:
 
 **For tax exclusive prices**
-`Tax = Line Price * 0.2`
+    Tax = Line Price * 0.2
 
