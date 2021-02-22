@@ -17,3 +17,16 @@ Tax calculations are performed **per line**, not per item. For a tax rate of 20%
 ```
 Tax = Line Price * 0.2
 ```
+**For tax inclusive prices**
+```
+Tax = Line Price * 0.2
+```
+Note how the tax is not exactly 20% of the line price when prices include tax already. Doing a regular percentage calculation would essentially be taxing the tax already applied :)
+
+## Showing 0 value taxes
+
+These are hidden by default. To show empty taxes, use the snippet:
+```
+add_filter( 'easyreservations_order_hide_zero_taxes', '__return_false' );
+```
+
