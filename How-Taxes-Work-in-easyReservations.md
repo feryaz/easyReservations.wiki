@@ -19,7 +19,7 @@ Tax = Line Price * 0.2
 ```
 **For tax inclusive prices**
 ```
-Tax = Line Price * 0.2
+Tax = Line Price - Line Price / 1.2
 ```
 Note how the tax is not exactly 20% of the line price when prices include tax already. Doing a regular percentage calculation would essentially be taxing the tax already applied :)
 
